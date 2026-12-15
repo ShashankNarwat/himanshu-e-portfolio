@@ -1,0 +1,9 @@
+Trial_ID,n_estimators,max_depth,min_samples_leaf,Train_R2,CV_R2,CV_R2_Std,CV_Log_R2,CV_RMSE,CV_MAE,Status,Insight
+RF_01,10,None,1,0.9708,0.8798,0.0491,0.9029,180220.0,83741.0,Overfitting,Small unpruned 10-tree forest retains high variance
+RF_02,100,None,1,0.9766,0.8829,0.0455,0.9092,177686.0,80829.0,Compare,100 trees cut variance via bagging but depth unlimited
+RF_03,100,8,5,0.9062,0.8559,0.0433,0.8984,198304.0,90156.0,Underfit,Too shallow for multi-segment car pricing
+RF_04,100,14,2,0.9566,0.8787,0.0463,0.9104,180980.0,81198.0,Strong,Balanced depth=14 & leaf=2 prevents exact memorization
+RF_05,200,14,2,0.9577,0.8768,0.0481,0.9107,182181.0,81045.0,Best Balance,Selected: 200 trees lock variance low with healthy Train-CV gap
+RF_06,200,18,2,0.9592,0.8773,0.0472,0.9105,181901.0,81019.0,Compare,Deeper depth=18 yields nearly identical CV with tighter train fit
+RF_07,200,14,5,0.9189,0.8623,0.0433,0.9084,193793.0,84177.0,Compare,Bigger leaves slightly over-smooth high-end cars
+RF_08,300,16,2,0.9585,0.8777,0.0477,0.9109,181588.0,80921.0,Compare,Marginal gain past 200 trees; higher compute time

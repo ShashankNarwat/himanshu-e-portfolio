@@ -1,0 +1,5 @@
+Model,Member,Hyperparameters,Train_R2,CV_R2,Test_R2,Test_Log_R2,Test_RMSE,Test_MAE
+"Random Forest Regressor (200 trees, depth=14)",Himanshu,"n_estimators=200, max_depth=14, min_samples_leaf=2",0.9601,0.8768,0.9244,0.9054,128776.0,72207.0
+Team Log-Average Ensemble (All 3),Team,Equal average of Ridge + KNN + RF (log1p space),,,0.8948,0.913,151893.0,74232.0
+"Ridge Regression (alpha=10, log1p)",Himesh Sharma,"alpha=10.0, StandardScaler, log1p(target)",0.8998,0.8928,0.8816,0.8731,161159.0,87096.0
+"KNN Regressor (k=5, p=1, distance)",Shashank,"n_neighbors=5, p=1, weights=distance, StandardScaler",0.9992,0.8087,0.7644,0.8812,227296.0,92358.0

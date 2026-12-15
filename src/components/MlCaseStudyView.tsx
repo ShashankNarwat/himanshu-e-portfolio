@@ -243,7 +243,7 @@ export default function MlCaseStudyView() {
 
               <div className="mt-6 grid gap-7 lg:grid-cols-12 lg:items-start">
                 {/* Left: Plain-English + Why It Matters + Verified Output */}
-                <div className={step.image ? "space-y-4 lg:col-span-6" : "space-y-4 lg:col-span-5"}>
+                <div className={step.image ? "min-w-0 space-y-4 lg:col-span-6" : "min-w-0 space-y-4 lg:col-span-5"}>
                   <div className="rounded-2xl border border-[#DED3C5] bg-[#F7F2E9] p-4">
                     <p className="text-[11px] font-semibold uppercase tracking-wider text-[#C58E72]">
                       Easy Explanation
@@ -274,7 +274,7 @@ export default function MlCaseStudyView() {
                 </div>
 
                 {/* Right: Code Block + Diagram Photo (if this step generates one) */}
-                <div className={step.image ? "space-y-5 lg:col-span-6" : "lg:col-span-7"}>
+                <div className={step.image ? "min-w-0 space-y-5 lg:col-span-6" : "min-w-0 lg:col-span-7"}>
                   <div className="overflow-hidden rounded-2xl border border-[#DED3C5] bg-[#F7F2E9]">
                     <div className="flex items-center justify-between border-b border-[#DED3C5] bg-[#EDE3D5] px-4 py-2.5">
                       <span className="flex items-center gap-2 text-xs font-semibold text-[#40352F]">
@@ -343,7 +343,7 @@ export default function MlCaseStudyView() {
       <section id="phase-3" className="scroll-mt-24 space-y-8">
         <div className="grid gap-8 lg:grid-cols-12">
           {/* Interactive Trial Explorer + Full Table */}
-          <div className="rounded-3xl border border-[#DED3C5] bg-[#FFFCF7] p-6 sm:p-7 lg:col-span-7">
+          <div className="min-w-0 rounded-3xl border border-[#DED3C5] bg-[#FFFCF7] p-6 sm:p-7 lg:col-span-7">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C58E72]">
               Phase 3 · Hyperparameter Tuning
             </span>
@@ -538,7 +538,7 @@ export default function MlCaseStudyView() {
                 </span>
               </div>
 
-              <div className="mt-4 grid grid-cols-3 gap-2.5 text-center">
+              <div className="mt-4 grid grid-cols-1 gap-2.5 text-center sm:grid-cols-3">
                 <div className="rounded-xl border border-[#C58E72]/50 bg-[#FFFCF7] p-3">
                   <p className="text-[10px] font-semibold uppercase text-[#C58E72]">
                     Himanshu RF
@@ -597,7 +597,7 @@ export default function MlCaseStudyView() {
 
         {/* Shared Preprocessing Summary + Code */}
         <div className="grid gap-6 lg:grid-cols-12">
-          <div className="overflow-hidden rounded-2xl border border-[#DED3C5] bg-[#FFFCF7] lg:col-span-6">
+          <div className="min-w-0 overflow-hidden rounded-2xl border border-[#DED3C5] bg-[#FFFCF7] lg:col-span-6">
             <div className="border-b border-[#DED3C5] bg-[#F7F2E9] px-4 py-3">
               <h3 className="flex items-center gap-2 text-sm font-semibold text-[#40352F]">
                 <ShieldCheck className="h-4 w-4 text-[#C58E72]" />
@@ -619,8 +619,8 @@ export default function MlCaseStudyView() {
             </div>
           </div>
 
-          <div className="overflow-hidden rounded-2xl border border-[#DED3C5] bg-[#FFFCF7] lg:col-span-6">
-            <div className="flex items-center justify-between border-b border-[#DED3C5] bg-[#F7F2E9] px-4 py-3">
+          <div className="min-w-0 overflow-hidden rounded-2xl border border-[#DED3C5] bg-[#FFFCF7] lg:col-span-6">
+            <div className="flex items-center justify-between gap-2 border-b border-[#DED3C5] bg-[#F7F2E9] px-4 py-3">
               <span className="flex items-center gap-2 text-xs font-semibold text-[#40352F]">
                 <Code2 className="h-3.5 w-3.5 text-[#C58E72]" />
                 <span>00_Team_EDA_and_Preprocessing.ipynb (Shared Guardrails)</span>

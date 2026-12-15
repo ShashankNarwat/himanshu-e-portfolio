@@ -22,9 +22,9 @@ export default function HomePage() {
         {/* Editorial Hero */}
         <section className="mx-auto max-w-6xl px-5 pb-16 pt-10 sm:px-8 sm:pb-20 sm:pt-16">
           <div className="grid items-center gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#DED3C5] bg-[#EDE3D5] px-3.5 py-1.5 text-xs font-medium text-[#40352F]">
-                <GraduationCap className="h-3.5 w-3.5 text-[#C58E72]" />
+            <div className="min-w-0 lg:col-span-7">
+              <div className="mb-5 inline-flex max-w-full items-center gap-2 rounded-full border border-[#DED3C5] bg-[#EDE3D5] px-3.5 py-1.5 text-xs font-medium text-[#40352F]">
+                <GraduationCap className="h-3.5 w-3.5 shrink-0 text-[#C58E72]" />
                 <span>{PROFILE.degree} · {PROFILE.university}</span>
               </div>
 
@@ -59,9 +59,9 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="lg:col-span-5">
+            <div className="min-w-0 lg:col-span-5">
               <div className="relative mx-auto max-w-sm lg:max-w-none">
-                <div className="absolute -bottom-3 -right-3 h-full w-full rounded-3xl border border-[#DED3C5] bg-[#EDE3D5]" />
+                <div className="absolute -bottom-2 -right-2 h-full w-full rounded-3xl border border-[#DED3C5] bg-[#EDE3D5] sm:-bottom-3 sm:-right-3" />
                 <div className="relative overflow-hidden rounded-3xl border border-[#DED3C5] bg-[#FFFCF7] p-3 shadow-[0_12px_36px_rgba(64,53,47,0.06)]">
                   <div className="overflow-hidden rounded-2xl bg-[#EDE3D5]">
                     <img
